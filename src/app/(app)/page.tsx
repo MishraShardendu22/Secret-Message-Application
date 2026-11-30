@@ -194,13 +194,13 @@ export default function Home() {
           <div>
             <h3 className="text-xl font-bold mb-4">Connect With Us</h3>
             <div className="flex space-x-4">
-              <Link href="https://www.linkedin.com/in/shardendumishra22/" target="_blank" rel="noopener noreferrer">
+              <Link href="https://www.linkedin.com/in/mishrashardendu22/" target="_blank" rel="noopener noreferrer">
                 <Linkedin className="w-6 h-6 text-blue-400 hover:text-blue-300" />
               </Link>
               <Link href="https://gravatar.com/shardendumishra22" target="_blank" rel="noopener noreferrer">
                 <User className="w-6 h-6 text-blue-400 hover:text-blue-300" />
               </Link>
-              <Link href="https://leetcode.com/u/ShardenduMishra22/" target="_blank" rel="noopener noreferrer">
+              <Link href="https://leetcode.com/u/MishraShardendu22/" target="_blank" rel="noopener noreferrer">
                 <CodeXml  className="w-6 h-6 text-blue-400 hover:text-blue-300" />
               </Link>
               <Link href="https://github.com/MishraShardendu22" target="_blank" rel="noopener noreferrer">
